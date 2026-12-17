@@ -414,4 +414,4 @@ async def tocar(ctx, *, busca):
         await ctx.send("❌ Deu erro ao tentar tocar a música.")
         print(f"Erro no FFmpeg/Discord: {erro}")
 
-bot.run("COLOQUE_SEU_TOKEN_AQUI")
+bot.run()
